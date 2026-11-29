@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Smart Ledger</string>
+    <string name="notification_channel_overdue">Overdue Debt Reminders</string>
+    <string name="notification_channel_overdue_desc">Notifications for overdue customer balances and scheduled reminders</string>
+</resources>

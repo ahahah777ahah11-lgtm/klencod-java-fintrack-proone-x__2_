@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">دفتر الحسابات</string>
+    <string name="notification_channel_overdue">تنبيهات الديون المتأخرة</string>
+    <string name="notification_channel_overdue_desc">إشعارات الأرصدة المستحقة المتأخرة والتذكيرات المجدولة</string>
+</resources>
